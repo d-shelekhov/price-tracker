@@ -1,0 +1,25 @@
+### Django ###
+*.log
+*.pot
+*.pyc
+__pycache__/
+static
+
+# Environments
+.env
+.venv
+ENV/
+env/
+venv/
+
+# PyCharm files #
+.idea/*
+.idea/
+*.iws /out/
+!.idea/.gitignore
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+.DS_Store
